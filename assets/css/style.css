@@ -3180,7 +3180,7 @@ main p a:not(.btn):hover {
 
 /* Justified body text (wider screens only; narrow phone columns stay left-aligned) */
 @media (min-width: 700px) {
-  main p:not(.hero-page *):not(.hero *):not(.lab-hero *):not(.stat *):not(.member-card *):not(.text-center):not(.stats-note):not(.section-subtitle):not(.criteria-desc):not(.join-cta) {
+  main p:not(.hero-page *):not(.hero *):not(.lab-hero *):not(.stat *):not(.member-card *):not(.text-center):not(.stats-note):not(.section-subtitle):not(.criteria-desc):not(.join-cta):not(.card *):not(.section-intro):not(.fw-chips-note) {
     text-align: justify;
     -webkit-hyphens: auto;
     hyphens: auto;
@@ -3245,3 +3245,17 @@ html:has(body.page-lab){scroll-padding-top:8.5rem;}
 .fw-chips-note{margin:.35rem 0 0;font-size:.85rem;color:var(--color-text-muted);}
 
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+/* Lab layout audit fixes */
+#focus .card{display:flex;flex-direction:column;}
+#focus .card > p:last-child{margin-top:auto;padding-top:.75rem;}
+@media (max-width:600px){
+  #members .members-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;}
+  #members .member-card{padding:1rem .6rem;}
+  #members .member-card img{width:88px;height:88px;margin-bottom:.6rem;}
+  #members .member-card h4{font-size:.95rem;}
+  #members .member-card .member-role{font-size:.75rem;}
+  #members .member-card .member-focus{font-size:.78rem;}
+  .alumni-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;}
+  .alumni-item{padding:.7rem .75rem;}
+}
