@@ -3180,7 +3180,7 @@ main p a:not(.btn):hover {
 
 /* Justified body text (wider screens only; narrow phone columns stay left-aligned) */
 @media (min-width: 700px) {
-  main p:not(.hero-page *):not(.hero *):not(.lab-hero *):not(.stat *):not(.member-card *):not(.text-center):not(.stats-note):not(.section-subtitle):not(.criteria-desc):not(.join-cta):not(.card *):not(.section-intro):not(.fw-chips-note) {
+  main p:not(.hero-page *):not(.hero *):not(.lab-hero *):not(.stat *):not(.member-card *):not(.text-center):not(.stats-note):not(.section-subtitle):not(.criteria-desc):not(.join-cta):not(.card *):not(.section-intro):not(.fw-chips-note):not(.profile-title) {
     text-align: justify;
     -webkit-hyphens: auto;
     hyphens: auto;
@@ -3257,3 +3257,6 @@ html:has(body.page-lab){scroll-padding-top:8.5rem;}
   .alumni-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;}
   .alumni-item{padding:.7rem .75rem;}
 }
+
+.director-role a{color:inherit;text-decoration:underline;text-decoration-color:var(--color-accent);text-underline-offset:3px;}
+.director-role a:hover{color:var(--color-accent-text);}
