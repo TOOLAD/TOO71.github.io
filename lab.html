@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/css/style.css?v=20261117e" />
+    <link rel="stylesheet" href="assets/css/style.css?v=20261128a" />
     <link rel="stylesheet" href="assets/css/shared.css" />
       <script type="application/ld+json">
 {
@@ -58,7 +58,7 @@
     </script>
   </head>
 
-  <body>
+  <body class="page-lab">
     <a class="skip-link" href="#main">Skip to main content</a>
     <nav aria-label="Main">
       <div class="container">
@@ -196,18 +196,24 @@
             mathematical and computational principles governing how
             information, including physiological information, is represented,
             preserved, integrated, and interpreted by intelligent systems. We
-            develop and investigate nine complementary theoretical frameworks:
-            Cardiac Stability Theory (CST), Complementary Feature Domains
-            (CFD), Explainable-AI Trustworthiness (EAT), Physiologic Invariance
-            Theory (PIT), Physiologic Energy Conservation Theory (PECT),
-            Complementarity-Preserving Generative Theory (CPGT), Attractor
-            Domain Theory (ADT), Attractor-Vascular Coupling Theory (AVCT), and
-            Physiologic Trajectory Theory (PTT). These research directions
+            develop and investigate nine complementary theoretical frameworks,
+            listed below. These research directions
             address fundamental questions in representation learning,
             information theory, dynamical systems, physiological invariance,
             and computational trustworthiness, providing a theoretical
             foundation for advancing biomedical machine learning.
           </p>
+          <ul class="fw-chips" aria-label="The nine theoretical frameworks">
+            <li><a href="research.html#cst" title="Cardiac Stability Theory"><abbr title="Cardiac Stability Theory">CST</abbr> <span>Cardiac Stability Theory</span></a></li>
+            <li><a href="research.html#cfd" title="Complementary Feature Domains"><abbr title="Complementary Feature Domains">CFD</abbr> <span>Complementary Feature Domains</span></a></li>
+            <li><a href="research.html#eat" title="Explainable-AI Trustworthiness"><abbr title="Explainable-AI Trustworthiness">EAT</abbr> <span>Explainable-AI Trustworthiness</span></a></li>
+            <li><a href="research.html#pit" title="Physiologic Invariance Theory"><abbr title="Physiologic Invariance Theory">PIT</abbr> <span>Physiologic Invariance Theory</span></a></li>
+            <li><a href="research.html#pect" title="Physiologic Energy Conservation Theory"><abbr title="Physiologic Energy Conservation Theory">PECT</abbr> <span>Physiologic Energy Conservation Theory</span></a></li>
+            <li><a href="research.html#cpgt" title="Complementarity-Preserving Generative Theory"><abbr title="Complementarity-Preserving Generative Theory">CPGT</abbr> <span>Complementarity-Preserving Generative Theory</span></a></li>
+            <li><a href="research.html#adt" title="Attractor Domain Theory"><abbr title="Attractor Domain Theory">ADT</abbr> <span>Attractor Domain Theory</span></a></li>
+            <li><a href="research.html#avct" title="Attractor-Vascular Coupling Theory"><abbr title="Attractor-Vascular Coupling Theory">AVCT</abbr> <span>Attractor-Vascular Coupling Theory</span></a></li>
+            <li><a href="research.html#ptt" title="Physiologic Trajectory Theory"><abbr title="Physiologic Trajectory Theory">PTT</abbr> <span>Physiologic Trajectory Theory</span></a></li>
+          </ul>
           <p style="margin-top: 1rem">
             Our research translates these foundational principles into
             computational methods for cardiovascular monitoring, cuffless blood
@@ -280,14 +286,22 @@
         <div class="section-divider"></div>
 
         <h3 class="member-group">Lab Director</h3>
-        <div class="members-grid">
-          <a href="professional.html" class="member-card">
-            <img src="assets/images/professional-pic.jpeg" alt="Dr. Timothy Oladunni" width="400" height="400" />
+        <div class="director-card">
+          <img src="assets/images/professional-pic.jpeg" alt="Dr. Timothy Oladunni" width="400" height="400" />
+          <div class="director-text">
             <h4>Dr. Timothy Oladunni</h4>
-            <p class="member-role">Assistant Professor, Computer Science</p>
-            <p class="member-focus">Foundations of pattern recognition &amp; trustworthy machine learning</p>
-            <span class="member-link">View profile &rarr;</span>
-          </a>
+            <p class="director-role">Assistant Professor of Computer Science, Morgan State University</p>
+            <p class="director-focus">
+              Foundations of pattern recognition and trustworthy machine
+              learning, with applications in cardiovascular health,
+              epidemiology, and cryptography. Principal Investigator of the
+              NIH-funded <a href="orbil-ai.html">ORBIL-AI</a> project.
+            </p>
+            <p class="director-links">
+              <a href="professional.html" class="btn btn-primary">View profile</a>
+              <a href="publications.html" class="btn btn-outline-dark">Publications</a>
+            </p>
+          </div>
         </div>
 
         <h3 class="member-group">Graduate Researchers</h3>
@@ -408,7 +422,6 @@
         <h2>Student Opportunities</h2>
         <div class="section-divider"></div>
         <div class="section-content">
-          <h3 class="mt-0">Join Our Lab</h3>
           <p>
             The Oladunni Lab provides hands-on research experiences in machine learning,
             biomedical AI, epidemiology, data security, and applied data science. Students work on real datasets, contribute to ongoing
@@ -418,7 +431,7 @@
 
         <div class="two-cols join-cols">
           <div>
-            <h4>What We Look For</h4>
+            <h3 class="join-subhead">What We Look For</h3>
             <div class="criteria-item">
               <div class="criteria-title">Curiosity & Initiative</div>
               <p class="criteria-desc">Genuine interest in AI, healthcare, or signal processing</p>
@@ -438,7 +451,7 @@
           </div>
 
           <div>
-            <h4>What You'll Gain</h4>
+            <h3 class="join-subhead">What You&rsquo;ll Gain</h3>
             <div class="criteria-item accent">
               <p class="criteria-desc">Mentorship from experienced researchers</p>
             </div>
@@ -796,5 +809,23 @@
     </footer>
 
     <script src="assets/js/main.js?v=20261117b"></script>
+    <script>
+      (function () {
+        var links = document.querySelectorAll('.lab-quicknav a');
+        if (!('IntersectionObserver' in window) || !links.length) return;
+        var map = {};
+        links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting && map[e.target.id]) {
+              links.forEach(function (a) { a.classList.remove('is-active'); a.removeAttribute('aria-current'); });
+              map[e.target.id].classList.add('is-active');
+              map[e.target.id].setAttribute('aria-current', 'true');
+            }
+          });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        Object.keys(map).forEach(function (id) { var el = document.getElementById(id); if (el) obs.observe(el); });
+      })();
+    </script>
   </body>
 </html>

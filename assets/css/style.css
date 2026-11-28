@@ -3201,3 +3201,38 @@ main p a:not(.btn):hover {
 .join-cols{margin:2rem 0 0;}
 .join-cta{margin:2.25rem 0 0;padding:1.1rem 1.5rem;background:var(--color-bg-alt,#f4f6f9);border-radius:var(--radius-md,10px);text-align:center;}
 html{scroll-padding-top:5rem;}
+
+/* Lab page refinements */
+.lab-quicknav-wrap{position:sticky;top:71px;z-index:900;box-shadow:0 2px 8px rgba(15,23,42,.06);}
+.lab-quicknav a.is-active{background:var(--color-primary);border-color:var(--color-primary);color:#fff;}
+@media (max-width:760px){
+  .lab-quicknav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .lab-quicknav::-webkit-scrollbar{display:none;}
+  .lab-quicknav a{flex:0 0 auto;}
+}
+body.page-lab main > section:not(.hero-page){padding-top:4rem;padding-bottom:4rem;}
+html:has(body.page-lab){scroll-padding-top:8.5rem;}
+.fw-chips{list-style:none;padding:0;margin:1rem 0 .25rem;display:flex;flex-wrap:wrap;gap:.45rem;}
+.fw-chips a{display:inline-flex;align-items:baseline;gap:.4rem;padding:.3rem .7rem;border:1px solid #d6dbe3;border-radius:999px;background:#f8fafc;font-size:.82rem;color:var(--color-text);text-decoration:none;line-height:1.35;}
+.fw-chips a:hover,.fw-chips a:focus-visible{border-color:var(--color-primary);background:#eef3f9;}
+.fw-chips abbr{text-decoration:none;font-weight:700;color:var(--color-primary);}
+.director-card{display:flex;align-items:center;gap:2rem;max-width:820px;margin:1.25rem auto 0;padding:1.75rem 2rem;background:#fff;border-radius:var(--radius-md);box-shadow:var(--shadow-sm);border-top:4px solid var(--color-accent);}
+.director-card img{flex:0 0 auto;width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid var(--color-accent);}
+.director-text h4{margin:0 0 .25rem;font-size:1.35rem;color:var(--color-text);}
+.director-text .director-role{margin:0 0 .75rem;font-weight:600;color:var(--color-primary);font-size:.95rem;}
+.director-text .director-focus{margin:0 0 1rem;color:var(--color-text-muted);line-height:1.7;}
+.director-text .director-focus a{text-decoration:underline;}
+.director-links{display:flex;flex-wrap:wrap;gap:.75rem;margin:0;}
+@media (max-width:640px){.director-card{flex-direction:column;text-align:center;padding:1.5rem;}.director-links{justify-content:center;}}
+
+.join-subhead{font-size:1.05rem;margin:0 0 1rem;}
+
+@media (max-width: 400px) {
+  .status-legend { padding: 1rem; }
+  .status-legend div { flex-wrap: wrap; min-width: 0; }
+  .project-aside { max-width: 100%; overflow-x: auto; }
+}
+@media (max-width: 400px) {
+  .facts-grid { grid-template-columns: minmax(0, 1fr); }
+  .fact { min-width: 0; overflow-wrap: anywhere; }
+}
