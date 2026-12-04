@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/css/style.css?v=20261128e" />
+    <link rel="stylesheet" href="assets/css/style.css?v=20261203a" />
     <link rel="stylesheet" href="assets/css/shared.css" />
       <script type="application/ld+json">
 {
@@ -772,6 +772,52 @@
       </div>
     </section>
 
+    <section class="alt-bg cm-section" aria-labelledby="cm-title">
+      <div class="container">
+        <div class="cm-head">
+          <h2 id="cm-title">Where This Research Is Cited</h2>
+          <p class="cm-intro">
+            Countries of the institutions behind publications that cite
+            Dr. Oladunni&rsquo;s work, from the open scholarly index
+            OpenAlex and refreshed automatically every day.
+          </p>
+        </div>
+        <div id="citation-map" class="cm-card" data-citations="assets/data/citations.json" data-world="assets/data/countries-110m.json">
+          <div class="cm-map" aria-hidden="false"></div>
+          <aside class="cm-stats" aria-label="Citation summary">
+            <div class="cm-stat-main">
+              <span class="cm-num cm-num-countries">&ndash;</span>
+              <span class="cm-label">Countries represented</span>
+            </div>
+            <div class="cm-stat-sub">
+              <span class="cm-num-small cm-num-works">&ndash;</span>
+              <span class="cm-label">Citing publications</span>
+            </div>
+            <h3 class="cm-subhead">Leading countries</h3>
+            <ol class="cm-top"></ol>
+            <details class="cm-details">
+              <summary>All countries (<span class="cm-all-count">0</span>)</summary>
+              <ul class="cm-all"></ul>
+            </details>
+            <p class="cm-status" aria-live="polite"></p>
+          </aside>
+        </div>
+        <div class="cm-legend" aria-hidden="true">
+          <span><i class="cm-key-lab"></i>PRML Lab, Morgan State University</span>
+          <span><i class="cm-key-arc"></i>Citation pathway</span>
+          <span><i class="cm-key-fill"></i>More citing publications</span>
+        </div>
+        <p class="cm-note">
+          Source: <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a>,
+          updated <span class="cm-updated">live</span>. Each citing publication is
+          counted once for every country among its authors&rsquo; institutions;
+          self-citations are excluded. Coverage depends on OpenAlex&rsquo;s
+          records, so totals may differ from Google Scholar.
+          <a class="cm-openalex" href="https://openalex.org/authors/A5035151181" target="_blank" rel="noopener" hidden>Explore the full record on OpenAlex &rarr;</a>
+        </p>
+      </div>
+    </section>
+
     <section id="journal">
       <div class="container">
         <h2>Peer-Reviewed Journal Articles <span class="pub-count">(12)</span></h2>
@@ -1015,5 +1061,6 @@
     </footer>
 
     <script src="assets/js/main.js?v=20261117b"></script>
+    <script src="assets/js/citation-map.js?v=20261203b" defer></script>
   </body>
 </html>
