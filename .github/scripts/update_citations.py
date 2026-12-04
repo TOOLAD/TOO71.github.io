@@ -1,7 +1,8 @@
 """Refresh assets/data/citations.json from OpenAlex.
 
-Run daily by .github/workflows/update-citations.yml. Needs the repository
-secret OPENALEX_API_KEY (a free key from https://openalex.org/settings/api).
+Run daily by .github/workflows/update-citations.yml. Works without a key
+(it makes only a few requests a day); if the repository secret
+OPENALEX_API_KEY is set, it is used.
 
 Output: for every country, the number of distinct publications citing
 Dr. Oladunni's work that have at least one author at an institution in that
@@ -53,41 +54,34 @@ def short(u):
 
 
 def main():
-    if not KEY:
-        print("OPENALEX_API_KEY is not set; aborting without changing data.", file=sys.stderr)
-        sys.exit(1)
     author = AUTHOR
-    works = paged("/works", {"filter": f"author.id:{author}", "select": "id,cited_by_count"})
+    # Works by this author (fits in one page; no cursor paging needed).
+    works = get("/works", {"filter": f"author.id:{author}", "select": "id,cited_by_count", "per-page": 200}).get("results") or []
     cited = [short(w["id"]) for w in works if (w.get("cited_by_count") or 0) > 0]
+    if not cited:
+        print("No cited works found; leaving data unchanged.", file=sys.stderr)
+        sys.exit(1)
 
-    citing = {}
+    counts, total = {}, 0
     for i in range(0, len(cited), 50):
         chunk = "|".join(cited[i:i + 50])
-        for w in paged("/works", {"filter": f"cites:{chunk}", "select": "id,authorships"}):
-            citing.setdefault(short(w["id"]), w)
+        # Citing works, excluding self-citations, grouped by the countries of the authors' institutions.
+        flt = f"cites:{chunk},authorships.author.id:!{author}"
+        j = get("/works", {"filter": flt, "group_by": "authorships.countries"})
+        for g in j.get("group_by") or []:
+            code = short(g.get("key")).upper()
+            if len(code) == 2 and code.isalpha():
+                counts[code] = counts.get(code, 0) + int(g.get("count") or 0)
+        total += int(((get("/works", {"filter": flt, "per-page": 1, "select": "id"}).get("meta") or {}).get("count")) or 0)
 
-    counts, total, self_cites, with_country = {}, 0, 0, 0
-    for w in citing.values():
-        auths = w.get("authorships") or []
-        if any(short((a.get("author") or {}).get("id")) == author for a in auths):
-            self_cites += 1
-            continue
-        total += 1
-        cs = set()
-        for a in auths:
-            cs.update(c.upper() for c in (a.get("countries") or []) if c)
-            cs.update((inst.get("country_code") or "").upper() for inst in (a.get("institutions") or []) if inst.get("country_code"))
-        if cs:
-            with_country += 1
-        for c in cs:
-            counts[c] = counts.get(c, 0) + 1
+    if total == 0 and not counts:
+        print("OpenAlex returned no citing works; leaving data unchanged.", file=sys.stderr)
+        sys.exit(1)
 
     data = {
         "author": author,
         "counts": dict(sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))),
         "total": total,
-        "withCountry": with_country,
-        "self": self_cites,
         "citedWorks": len(cited),
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "OpenAlex (https://openalex.org)",
@@ -95,7 +89,7 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
         json.dump(data, f, indent=1)
-    print(f"{author}: {total} citing works, {len(counts)} countries, {self_cites} self-citations excluded")
+    print(f"{author}: {total} citing works (self-citations excluded), {len(counts)} countries")
 
 
 if __name__ == "__main__":
