@@ -3319,3 +3319,9 @@ html:has(body.page-lab){scroll-padding-top:8.5rem;}
 .cm-live-dot{width:8px;height:8px;border-radius:50%;background:#1f8a56;box-shadow:0 0 0 0 rgba(31,138,86,.5);animation:cm-live 2s ease-out infinite;}
 @keyframes cm-live{0%{box-shadow:0 0 0 0 rgba(31,138,86,.5);}70%{box-shadow:0 0 0 8px rgba(31,138,86,0);}100%{box-shadow:0 0 0 0 rgba(31,138,86,0);}}
 @media (prefers-reduced-motion:reduce){.cm-live-dot{animation:none;}}
+
+.member-card .member-tag{display:inline-block;margin:0 auto .7rem;padding:.12rem .55rem;border:1px solid #c9d6e8;border-radius:999px;background:#eef3f9;font-size:.7rem;font-weight:600;letter-spacing:.04em;color:var(--color-primary);}
+.member-card .member-role{margin-bottom:.45rem;}
+@media (max-width:600px){#members .member-card .member-tag{font-size:.65rem;margin-bottom:.5rem;}}
+#members .member-card .member-role{min-height:3.25em;display:flex;align-items:flex-start;justify-content:center;}
+@media (max-width:600px){#members .member-card .member-role{min-height:0;}}
