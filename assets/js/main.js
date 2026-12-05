@@ -73,3 +73,22 @@ document.addEventListener("DOMContentLoaded", function () {
       observer.observe(el);
     });
 });
+
+
+/* Justified text only reads well in wide columns: left-align narrow paragraphs */
+(function () {
+  var MIN = 440;
+  function mark() {
+    var ps = document.querySelectorAll('main p');
+    for (var i = 0; i < ps.length; i++) {
+      var w = ps[i].getBoundingClientRect().width;
+      if (w > 0) ps[i].classList.toggle('nj', w < MIN);
+    }
+  }
+  var t;
+  function later() { clearTimeout(t); t = setTimeout(mark, 150); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mark); else mark();
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', later);
+  document.addEventListener('toggle', later, true);
+})();
