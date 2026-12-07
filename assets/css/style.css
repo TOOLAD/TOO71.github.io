@@ -3333,3 +3333,4 @@ main p.nj{text-align:left !important;-webkit-hyphens:manual !important;hyphens:m
 .alumni-note{color:var(--color-text-muted);margin:0 0 1.25rem;}
 #members .member-card .member-tag{font-size:.72rem;}
 .section-content > p{max-width:82ch;}
+#members .member-card .member-role{text-align:center;}

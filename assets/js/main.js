@@ -81,8 +81,10 @@ document.addEventListener("DOMContentLoaded", function () {
   function mark() {
     var ps = document.querySelectorAll('main p');
     for (var i = 0; i < ps.length; i++) {
-      var w = ps[i].getBoundingClientRect().width;
-      if (w > 0) ps[i].classList.toggle('nj', w < MIN);
+      var p = ps[i];
+      p.classList.remove('nj');
+      var w = p.getBoundingClientRect().width;
+      if (w > 0 && w < MIN && getComputedStyle(p).textAlign === 'justify') p.classList.add('nj');
     }
   }
   var t;

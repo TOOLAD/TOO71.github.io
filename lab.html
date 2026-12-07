@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/css/style.css?v=20261204b" />
+    <link rel="stylesheet" href="assets/css/style.css?v=20261207a" />
     <link rel="stylesheet" href="assets/css/shared.css" />
       <script type="application/ld+json">
 {
@@ -184,6 +184,20 @@
             <p class="member-role">Undergraduate &middot; Computer Science</p>
             <span class="member-tag">ORBIL-AI</span>
             <p class="member-focus">Shared &amp; complementary information across biomedical data</p>
+            <span class="member-link">View profile &rarr;</span>
+          </a>
+          <a href="#studentModal16" data-toggle="modal" class="member-card">
+            <img src="assets/images/charles.jpg" alt="Charles Ehimare" width="400" height="400" />
+            <h4>Charles Ehimare</h4>
+            <p class="member-role">Undergraduate &middot; Cloud Computing</p>
+            <p class="member-focus">Cloud observability &amp; machine learning for workload anomaly detection</p>
+            <span class="member-link">View profile &rarr;</span>
+          </a>
+          <a href="#studentModal17" data-toggle="modal" class="member-card">
+            <img src="assets/images/oluwatomiwa.jpg" alt="Oluwatomiwa Baruwa" width="500" height="500" />
+            <h4>Oluwatomiwa Baruwa</h4>
+            <p class="member-role">Undergraduate &middot; Artificial Intelligence</p>
+            <p class="member-focus">NLP for underrepresented languages &amp; data analysis for public health</p>
             <span class="member-link">View profile &rarr;</span>
           </a>
         </div>
@@ -625,6 +639,26 @@
     </section>
 
     <!-- Student Project Modals -->
+    <div id="studentModal17" class="modal" role="dialog" aria-modal="true" aria-labelledby="studentModal17-title" hidden>
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" aria-label="Close" onclick="closeModal('studentModal17')">&times;</button>
+        <h2 id="studentModal17-title">Oluwatomiwa Baruwa</h2>
+        <p><strong>Undergraduate Researcher: Artificial Intelligence, Natural Language Processing &amp; Public Health Data</strong></p>
+        <p>Oluwatomiwa Baruwa is an Artificial Intelligence student at Morgan State University with a minor in Computer Science. She has long been interested in how technology works behind the scenes and how it can solve problems beyond the classroom. Her interests span artificial intelligence, cloud computing, and machine learning, particularly the ways these fields can intersect to create more reliable and accessible technologies.</p>
+        <p>Her research experience began through the UR2PhD research program, where she explored natural language processing (NLP) for underrepresented languages and varieties of Pidgin English, including Nigerian and Cameroonian Pidgin. She has also taken part in public health research, using Python and data analysis to examine healthcare disparities and environmental burdens. These experiences strengthened her interest in applying computational methods to problems that are often overlooked.</p>
+      </div>
+    </div>
+    <div id="studentModal16" class="modal" role="dialog" aria-modal="true" aria-labelledby="studentModal16-title" hidden>
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" aria-label="Close" onclick="closeModal('studentModal16')">&times;</button>
+        <h2 id="studentModal16-title">Charles Ehimare</h2>
+        <p><strong>Undergraduate Research Assistant: Cloud Infrastructure, Observability &amp; Applied Machine Learning</strong></p>
+        <p>Charles Ehimare is a Cloud Computing student at Morgan State University (4.0 GPA, graduating May 2027) focused on cloud infrastructure, observability, and applied machine learning.</p>
+        <p>As an undergraduate research assistant, he built a Kubernetes monitoring platform with Prometheus and Grafana. He stress-tested it with k6, simulating more than 900 users over 16 hours, and trained SVM and One-Class SVM models to detect workload anomalies.</p>
+        <p>As a STARS research intern at the University of California San Diego, he built a data pipeline and a Streamlit dashboard showing neural activity across eight brain regions, applied PCA, t-SNE, and Isomap for dimensionality reduction, and presented the results at the STARS Summer Research Conference.</p>
+        <p>Beyond research, he builds backend and full-stack applications: REST APIs with FastAPI, Flask, and PostgreSQL, containerized with Docker and deployed to AWS. He has also secured an AI-driven auto-scaling system with SSH hardening and encryption of stored data and network traffic.</p>
+      </div>
+    </div>
     <div id="studentModal10" class="modal" role="dialog" aria-modal="true" aria-labelledby="studentModal10-title" hidden>
       <div class="modal-dialog">
         <button type="button" class="modal-close" aria-label="Close" onclick="closeModal('studentModal10')">&times;</button>
@@ -823,7 +857,7 @@
       </div>
     </footer>
 
-    <script src="assets/js/main.js?v=20261204a"></script>
+    <script src="assets/js/main.js?v=20261207a"></script>
     <script>
       (function () {
         var links = document.querySelectorAll('.lab-quicknav a');
