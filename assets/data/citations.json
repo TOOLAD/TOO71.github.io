@@ -3,9 +3,9 @@
  "counts": {
   "IN": 339,
   "CN": 236,
-  "US": 224,
+  "US": 223,
   "ID": 118,
-  "GB": 86,
+  "GB": 85,
   "SA": 52,
   "TR": 51,
   "MY": 48,
@@ -34,7 +34,7 @@
   "RU": 13,
   "SG": 13,
   "TH": 13,
-  "ZA": 12,
+  "ZA": 13,
   "GR": 10,
   "IE": 10,
   "JO": 10,
@@ -107,8 +107,8 @@
   "XK": 1,
   "ZM": 1
  },
- "total": 1565,
+ "total": 1567,
  "citedWorks": 37,
- "updated": "2026-12-11T00:05:41Z",
+ "updated": "2026-12-12T00:27:51Z",
  "source": "OpenAlex (https://openalex.org)"
 }
