@@ -7,7 +7,7 @@
   "ID": 118,
   "GB": 85,
   "SA": 52,
-  "TR": 51,
+  "TR": 52,
   "MY": 48,
   "PK": 42,
   "AU": 38,
@@ -15,8 +15,8 @@
   "IT": 37,
   "BR": 35,
   "CA": 35,
+  "DE": 29,
   "FR": 29,
-  "DE": 28,
   "BD": 25,
   "ES": 25,
   "IQ": 20,
@@ -107,8 +107,8 @@
   "XK": 1,
   "ZM": 1
  },
- "total": 1567,
+ "total": 1569,
  "citedWorks": 37,
- "updated": "2026-12-12T00:27:51Z",
+ "updated": "2026-12-12T23:04:28Z",
  "source": "OpenAlex (https://openalex.org)"
 }
