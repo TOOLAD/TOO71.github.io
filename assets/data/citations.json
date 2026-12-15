@@ -13,7 +13,7 @@
   "AU": 38,
   "KR": 38,
   "IT": 37,
-  "BR": 35,
+  "BR": 36,
   "CA": 35,
   "DE": 29,
   "FR": 29,
@@ -107,8 +107,8 @@
   "XK": 1,
   "ZM": 1
  },
- "total": 1569,
+ "total": 1570,
  "citedWorks": 37,
- "updated": "2026-12-13T22:50:20Z",
+ "updated": "2026-12-15T03:34:50Z",
  "source": "OpenAlex (https://openalex.org)"
 }
