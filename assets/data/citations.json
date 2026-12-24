@@ -1,7 +1,7 @@
 {
  "author": "A5035151181",
  "counts": {
-  "IN": 347,
+  "IN": 348,
   "CN": 236,
   "US": 225,
   "ID": 119,
@@ -107,8 +107,8 @@
   "XK": 1,
   "ZM": 1
  },
- "total": 1592,
+ "total": 1593,
  "citedWorks": 37,
- "updated": "2026-12-23T14:52:16Z",
+ "updated": "2026-12-24T14:49:40Z",
  "source": "OpenAlex (https://openalex.org)"
 }
